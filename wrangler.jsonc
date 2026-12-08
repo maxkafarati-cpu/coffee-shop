@@ -1,0 +1,6 @@
+{
+  "name": "coffee-shop",
+  "compatibility_date": "2026-10-01",
+  "assets": { "directory": "./public" },
+  "preview_urls": false
+}
